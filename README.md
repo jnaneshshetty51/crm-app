@@ -30,7 +30,7 @@ CRM Pro is a sophisticated, high-performance Customer Relationship Management ap
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/jnaneshshetty/crm-app.git
+   git clone https://github.com/jnaneshshetty51/crm-app.git
    ```
 
 2. Install dependencies:
